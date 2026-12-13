@@ -52,7 +52,7 @@ Tenant-Management-System/
 
 The project uses PHP and MySQL to connect to the database.
 
-Database name: `mylogin`
+Database name: `mylab`
 
 The database connection is handled through the `connect.php` file.
 
@@ -63,7 +63,7 @@ The database connection is handled through the `connect.php` file.
 3. Copy the project folder into `C:\xampp\htdocs`.
 4. Open Visual Studio Code.
 5. Open the project folder.
-6. Create the database named `mylogin` using phpMyAdmin.
+6. Create the database named `mylab` using phpMyAdmin.
 7. Open your browser.
 8. Visit:
 
